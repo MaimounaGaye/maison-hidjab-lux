@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIJAB LUXE SÉNÉGAL | Grossiste & Détail</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-2 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#accueil">
+                <h1>Hidjab lux</h1>
+                <img src="./image/telechargemen1.jpg.jpeg" alt="hidjab" width="50" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <i class="fas fa-bars text-dark"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#boutique">Boutique</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#temoignages">Témoignages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#localisation">Localisation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-dark rounded-pill px-4 position-relative py-2" data-bs-toggle="modal"
+                            data-bs-target="#cartModal">
+                            <i class="fas fa-shopping-bag me-2"></i> Panier
+                            <span id="cart-count"
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="accueil" class="hero">
+        <div class="container">
+            <h1 class="display-1 fw-black mb-3 animate__animated animate__fadeInDown">L'Élégance Suprême</h1>
+            <p class="fs-4 mb-5 animate__animated animate__fadeInUp">N°1 du Hijab de Luxe au Sénégal • Grossiste &
+                Détail</p>
+            <a href="#boutique"
+                class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold text-white shadow-lg animate__animated animate__pulse animate__infinite">DÉCOUVRIR
+                LA COLLECTION</a>
+        </div>
+    </header>
+
+    <section id="boutique" class="container py-5 mt-5">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold">Notre Boutique</h2>
+            <p class="text-muted">Prix dégressifs appliqués automatiquement dès 10 pièces par modèle</p>
+            <div class="d-flex justify-content-center mt-3">
+                <div style="width: 80px; height: 4px; background: var(--gold); border-radius: 2px;"></div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/image3.jpg.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3">Soie de Médine Royale</h4>
+                        <p class="mb-4 text-muted">Détail: 3.000F | <span class="badge badge-gros">Gros: 2.500F</span>
+                        </p>
+                        <button onclick="addToCart('Soie de Médine', 3000, 2500)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/mpk.jpg.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3">Jersey Premium Luxe</h4>
+                        <p class="mb-4 text-muted">Détail: 3.500F | <span class="badge badge-gros">Gros: 3.000F</span>
+                        </p>
+                        <button onclick="addToCart('Jersey Premium', 3500, 3000)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/mm.jpg.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3">Mousseline Douce</h4>
+                        <p class="mb-4 text-muted">Détail: 3.000F | <span class="badge badge-gros">Gros: 2.500F</span>
+                        </p>
+                        <button onclick="addToCart('Mousseline Douce', 3500, 2000)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/phk.jpg.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3">coton 2m</h4>
+                        <p class="mb-4 text-muted">Détail: 2.000F | <span class="badge badge-gros">Gros: 1.500F</span>
+                        </p>
+                        <button onclick="addToCart('coton', 2000, 1500)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/WhatsApp Image 2026-03-12 at 11.06.21.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3">pashmina</h4>
+                        <p class="mb-4 text-muted">Détail: 3.000F | <span class="badge badge-gros">Gros: 2.000F</span>
+                        </p>
+                        <button onclick="addToCart('pashmina', 3000, 2000)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="image/php.jpg.jpeg" class="product-img">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold mb-3"> voile abiba</h4>
+                        <p class="mb-4 text-muted">Détail: 1.500F | <span class="badge badge-gros">Gros: 1.000F</span>
+                        </p>
+                        <button onclick="addToCart('Soie de Médine', 1500, 1000)"
+                            class="btn btn-dark w-100 rounded-pill py-3 fw-bold">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galerie" class="container-fluid py-5 bg-light">
+        <h2 class="text-center fw-bold mb-5 display-5">Galarie d image</h2>
+        <div class="row g-3 px-3">
+            <div class="col-md-3 col-6"><img src="image/telechargemen4.jpg.jpeg" class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/telechargement2.jpg.jpeg" class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-03 at 20.03.50.jpeg"
+                    class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-03 at 18.31.48.jpeg"
+                    class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-04 at 18.52.08.jpeg"
+                    class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-03 at 18.31.48.jpeg"
+                    class="gal-img shadow"></div>
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-04 at 18.52.09.jpeg"
+                    class="gal-img shadow"></div>
+
+            <div class="col-md-3 col-6"><img src="image/WhatsApp Image 2026-03-04 at 21.43.33.jpeg"
+                    class="gal-img shadow"></div>
+
+
+
+        </div>
+    </section>
+
+    <section id="temoignages" class="container py-5 bg-light">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold">Ce Que Disent Nos Clientes</h2>
+            <p class="text-muted">Découvrez les expériences de celles qui nous font confiance</p>
+            <div class="d-flex justify-content-center mt-3">
+                <div style="width: 80px; height: 4px; background: var(--gold); border-radius: 2px;"></div>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card h-100">
+                    <div class="stars mb-3">
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                    </div>
+                    <p class="mb-3 fst-italic">"Une qualité exceptionnelle ! Les hijabs sont magnifiques et la livraison ultra-rapide. Je recommande vivement !"</p>
+                    <div class="d-flex align-items-center">
+                        <div class="avatar-circle bg-secondary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Aïssa Diop</h6>
+                            <small class="text-muted">Dakar</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card h-100">
+                    <div class="stars mb-3">
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                    </div>
+                    <p class="mb-3 fst-italic">"Service client au top ! Les prix grossistes sont vraiment avantageux. Je fais toutes mes commandes ici."</p>
+                    <div class="d-flex align-items-center">
+                        <div class="avatar-circle bg-secondary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Fatou Bâ</h6>
+                            <small class="text-muted">Thiès</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card h-100">
+                    <div class="stars mb-3">
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                    </div>
+                    <p class="mb-3 fst-italic">"Les tissus sont de très bonne qualité et les couleurs sont magnifiques en réalité. Merci pour votre professionnalisme !"</p>
+                    <div class="d-flex align-items-center">
+                        <div class="avatar-circle bg-secondary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Marième Fall</h6>
+                            <small class="text-muted">Saint-Louis</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5 text-center">
+        <h3 class="mb-5 text-muted fw-bold">Partenaires de Paiement Officiels</h3>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-3 col-6">
+                <div class="pay-box shadow-sm">
+                    <img src="image/WhatsApp Image 2026-03-04 at 22.29.53.jpeg"
+                        class="pay-logo"><br><b>Wave Sénégal</b>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="pay-box shadow-sm">
+                    <img src="image/image22.jpg.jpeg"
+                        class="pay-logo"><br><b>Orange Money</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="localisation" class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold">Retrouvez-Nous en Boutique</h2>
+            <p class="text-muted">Venez découvrir notre collection et bénéficier de conseils personnalisés</p>
+            <div class="d-flex justify-content-center mt-3">
+                <div style="width: 80px; height: 4px; background: var(--gold); border-radius: 2px;"></div>
+            </div>
+        </div>
+        
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="location-card bg-white p-4 rounded-4 shadow-sm h-100">
+                    <h4 class="fw-bold mb-4"><i class="fas fa-map-marker-alt text-warning me-2"></i>Notre Adresse</h4>
+                    
+                    <div class="mb-4">
+                        <h6 class="fw-bold text-muted mb-3">Hijab Luxe Sénégal</h6>
+                        <p class="mb-2"><strong>Adresse:</strong> Marché Sandaga, 2ème Étage, Boutique N°145</p>
+                        <p class="mb-2"><strong>Quartier:</strong> Plateau - Dakar</p>
+                        <p class="mb-2"><strong>Téléphone:</strong> 221 78 556 13 45</p>
+                        <p class="mb-2"><strong>WhatsApp:</strong> 221 78 556 13 45</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h6 class="fw-bold text-muted mb-3">Horaires d'Ouverture</h6>
+                        <div class="opening-hours">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Lundi - Vendredi:</span>
+                                <span class="fw-bold">08h30 - 19h00</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Samedi:</span>
+                                <span class="fw-bold">09h00 - 18h00</span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span>Dimanche:</span>
+                                <span class="fw-bold text-danger">Fermé</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <h6 class="fw-bold text-muted mb-3">Services en Boutique</h6>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Essai et conseil personnalisé</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Paiement sur place (Wave/Orange Money/Espèces)</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Retrait gratuit des commandes en ligne</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Commandes spéciales et sur mesure</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="d-grid gap-2">
+                        <button onclick="getDirections()" class="btn btn-warning rounded-pill py-3 fw-bold">
+                            <i class="fas fa-directions me-2"></i>Obtenir l'Itinéraire
+                        </button>
+                        <button onclick="callStore()" class="btn btn-outline-dark rounded-pill py-3 fw-bold">
+                            <i class="fas fa-phone me-2"></i>Appeler la Boutique
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="map-container rounded-4 overflow-hidden shadow-sm h-100">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.4035789395!2d-17.4467!3d14.6928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDQxJzMyLjEiTiAxN8KwMjYnNDguMiJF!5e0!3m2!1sfr!2ssn!4v1"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        class="w-100 h-100">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-light rounded-4 p-4 text-center">
+                    <h5 class="fw-bold mb-3"><i class="fas fa-info-circle text-info me-2"></i>Bon à Savoir</h5>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="p-3">
+                                <i class="fas fa-parking text-primary fs-3 mb-2"></i>
+                                <h6 class="fw-bold">Parking Disponible</h6>
+                                <p class="text-muted small mb-0">Parking public à proximité du marché</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3">
+                                <i class="fas fa-bus text-success fs-3 mb-2"></i>
+                                <h6 class="fw-bold">Transport en Commun</h6>
+                                <p class="text-muted small mb-0">Lignes 23, 45, 67 - Arrêt Sandaga</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3">
+                                <i class="fas fa-shield-alt text-warning fs-3 mb-2"></i>
+                                <h6 class="fw-bold">Zone Sécurisée</h6>
+                                <p class="text-muted small mb-0">Marché sous surveillance 24h/24</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container py-5 mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 bg-white p-5 shadow-lg rounded-4 border">
+                <h2 class="text-center mb-4 fw-bold">Une question ? Une série spéciale ?</h2>
+                <p class="text-center text-muted mb-5"></p>
+                <input type="text" id="c-nom" class="form-control mb-3" placeholder="Votre Nom Complet">
+                <textarea id="c-msg" class="form-control mb-3 rounded-4" rows="4"
+                    placeholder="Votre message..."></textarea>
+                <button onclick="sendContact()"
+                    class="btn btn-warning w-100 py-3 rounded-pill fw-bold text-white shadow">ENVOYER VIA
+                    WHATSAPP</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center text-lg-start">
+            <div class="row g-5">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <img src="image/telechargemen1.jpg.jpeg" alt="Logo Hijab Luxe SN"
+                        class="footer-logo mb-4">
+                    <p class="text-white-50">Nous frabriquons ce que nous vendons,nous vendonsce que nous fabriquons</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Livraison Express</h5>
+                    <p class="text-white-50"><i class="fas fa-truck me-2 text-warning"></i> Dakar : 2.000F (24h)</p>
+                    <p class="text-white-50"><i class="fas fa-globe-africa me-2 text-warning"></i> Régions : 2.000F
+                        (48h)</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Suivez-nous</h5>
+                    <div class="d-flex gap-3 fs-3 justify-content-center justify-content-lg-start">
+                        <a href="#" class="text-white footer-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white footer-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="text-white footer-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-5 border-secondary">
+            <p class="text-center small text-white-50 mt-4 mb-0 py-2"> 2026 HIJAB SÉNÉGAL BUSINESS - Solution
+                e-Commerce VIP Gemini.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+                <div class="modal-header bg-dark text-white border-0 py-4">
+                    <h5 class="modal-title fs-3 fw-bold"> Votre Commande</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-5 bg-white">
+                    <div id="cart-content" class="mb-4"></div>
+
+                    <div class="row g-3 mb-4 border-top pt-4">
+                        <h6 class="fw-bold text-muted mb-2">Informations de Livraison :</h6>
+                        <div class="col-md-6"><input type="text" id="o-name" class="form-control"
+                                placeholder="Nom Complet"></div>
+                        <div class="col-md-6">
+                            <select id="o-ship" class="form-select" onchange="updateTotal()">
+                                <option value="1500">Dakar (+2.000F)</option>
+                                <option value="3000">Régions (+2.000F)</option>
+                            </select>
+                        </div>
+                        <div class="col-12"><input type="text" id="o-addr" class="form-control"
+                                placeholder="Adresse Exacte (Ville, Quartier, Rue)"></div>
+                    </div>
+
+                    <h6 class="fw-bold mb-3">Payer via Mobile :</h6>
+                    <div class="row g-2 mb-4">
+                        <div class="col-6">
+                            <div class="pay-box active text-center" id="m-wave" onclick="setPay('Wave')">
+                                <img src="image/WhatsApp Image 2026-03-04 at 22.29.53.jpeg"
+                                    height="30"><br><b>Wave</b>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="pay-box text-center" id="m-om" onclick="setPay('Orange Money')">
+                                <img src="image/image22.jpg.jpeg"
+                                    height="30"><br><b>O. Money</b>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center border-top pt-4">
+                        <h3 class="fw-bold mb-0">TOTAL FINAL :</h3>
+                        <h2 id="total-price" class="fw-black text-warning mb-0">0 FCFA</h2>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 p-4 bg-light">
+                    <button onclick="checkout()"
+                        class="btn btn-warning btn-lg w-100 py-3 rounded-pill fw-bold text-white shadow fs-4">CONFIRMER
+                        SUR WHATSAPP</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
